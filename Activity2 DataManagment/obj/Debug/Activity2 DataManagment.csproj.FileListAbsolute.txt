@@ -1,0 +1,22 @@
+Z:\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\bin\Debug\Activity2 DataManagment.exe.config
+Z:\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\bin\Debug\Activity2 DataManagment.exe
+Z:\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\bin\Debug\Activity2 DataManagment.pdb
+Z:\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2 DataManagment.csproj.AssemblyReference.cache
+Z:\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2 DataManagment.csproj.SuggestedBindingRedirects.cache
+Z:\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2_DataManagment.Form1.resources
+Z:\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2_DataManagment.Properties.Resources.resources
+Z:\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2 DataManagment.csproj.GenerateResource.cache
+Z:\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2 DataManagment.csproj.CoreCompileInputs.cache
+Z:\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2 DataManagment.exe
+Z:\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2 DataManagment.pdb
+C:\Users\Buytoday.lk\Desktop\2.1 semester\c#\practical\C#database Conection\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\bin\Debug\Activity2 DataManagment.exe.config
+C:\Users\Buytoday.lk\Desktop\2.1 semester\c#\practical\C#database Conection\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\bin\Debug\Activity2 DataManagment.exe
+C:\Users\Buytoday.lk\Desktop\2.1 semester\c#\practical\C#database Conection\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\bin\Debug\Activity2 DataManagment.pdb
+C:\Users\Buytoday.lk\Desktop\2.1 semester\c#\practical\C#database Conection\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2 DataManagment.csproj.AssemblyReference.cache
+C:\Users\Buytoday.lk\Desktop\2.1 semester\c#\practical\C#database Conection\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2 DataManagment.exe.config
+C:\Users\Buytoday.lk\Desktop\2.1 semester\c#\practical\C#database Conection\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2_DataManagment.Form1.resources
+C:\Users\Buytoday.lk\Desktop\2.1 semester\c#\practical\C#database Conection\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2_DataManagment.Properties.Resources.resources
+C:\Users\Buytoday.lk\Desktop\2.1 semester\c#\practical\C#database Conection\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2 DataManagment.csproj.GenerateResource.cache
+C:\Users\Buytoday.lk\Desktop\2.1 semester\c#\practical\C#database Conection\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2 DataManagment.csproj.CoreCompileInputs.cache
+C:\Users\Buytoday.lk\Desktop\2.1 semester\c#\practical\C#database Conection\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2 DataManagment.exe
+C:\Users\Buytoday.lk\Desktop\2.1 semester\c#\practical\C#database Conection\C#database Conection\Activity2 DataManagment\Activity2 DataManagment\obj\Debug\Activity2 DataManagment.pdb
